@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>GREEN TOWN</title>
+<meta name="claude:search" content="เว็บไซต์ของเมือง GREEN TOWN เซิร์ฟเวอร์ FiveM roleplay ภาษาไทย มีเมนูข้างกดเปิดได้ มีเมนู Home กฎ RP กฎประเทศ กฎการพื้นฐานกิจกรรม Council Police Medic และปุ่มเข้าเล่นกับดิสคอร์ด หน้ากฎ RP มีกฎการสวมบทบาท เช่น Power Gaming OOC Toxic Sexual Harassment Revenge Kill Spawn Kill Drive By Deathmatch Meta Gaming Stream Snipe Multi ID Ban Evasion พร้อมโทษใบเหลือง ใบส้ม ใบแดง หน้า Home มีปุ่มเข้าเล่นกับ Discord ทางลัดไปหน้ากฎ และขั้นตอนเริ่มเล่น หน้ากฎประเทศมี 22 ข้อ เช่น ห้ามบูสไมค์ ห้ามพูดถึงประเทศอื่น ห้ามห่อศพหน่วยงาน หน้าอื่นยังว่าง ใช้บนมือถือ มีโหมดมืดและสว่าง">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600&family=Sarabun:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f2f5f1;--surface:#fff;--text:#18211c;--muted:#5f7066;--line:#d6dfd8;--accent:#1f7a4a;--accent-bg:#dcefe3;box-sizing:border-box}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1512;--surface:#16201b;--text:#e7efe9;--muted:#8fa399;--line:#25342c;--accent:#5bbf86;--accent-bg:#1a2c22;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1512;--surface:#16201b;--text:#e7efe9;--muted:#8fa399;--line:#25342c;--accent:#5bbf86;--accent-bg:#1a2c22;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font:400 17px/1.7 "Sarabun",system-ui,sans-serif;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:10px 16px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.burger{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center}
+.brand{font:600 22px/1 "Kanit",system-ui,sans-serif;letter-spacing:.04em}
+.brand b{color:var(--accent);font-weight:600}
+main{max-width:680px;margin:0 auto;padding:32px 20px 60px}
+h1{font:600 32px/1.3 "Kanit",system-ui,sans-serif;margin:0 0 8px}
+.sub{color:var(--muted);margin:0}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
+.drawer{position:fixed;top:0;bottom:0;left:0;width:min(82vw,320px);background:var(--surface);border-right:1px solid var(--line);transform:translateX(-100%);transition:transform .22s;z-index:30;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 16px) 14px calc(env(safe-area-inset-bottom,0px) + 16px);overflow-y:auto;visibility:hidden}
+body.open .drawer{transform:none;visibility:visible}
+body.open .scrim{opacity:1;pointer-events:auto}
+.grp{font-size:14px;color:var(--muted);letter-spacing:.08em;margin:14px 8px 6px}
+.nav{transition:background .2s,color .2s;display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:none;border:0;border-radius:12px;padding:12px;font-size:18px;color:var(--muted)}
+.nav svg{flex:none}
+.nav.sm{padding:8px 12px 8px 48px;font-size:16px}
+.nav.on{background:var(--accent-bg);color:var(--accent);font-weight:600}
+.cta{margin-top:auto;display:grid;gap:10px;padding-top:16px}
+.cta button,.cta a{text-decoration:none;border:0;border-radius:14px;padding:14px;font-weight:600;display:flex;justify-content:center;align-items:center;gap:8px}
+.play{background:var(--text);color:var(--bg)}
+.dc{background:#5865f2;color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 24px);transform:translateX(-50%);background:var(--text);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:40;width:max-content;max-width:90vw}
+.toast.show{opacity:1}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+#c>*,.pg{animation:up .4s ease both}
+#c>*:nth-child(n+2){animation-delay:.06s}
+#c>*:nth-child(n+3){animation-delay:.12s}
+#c>*:nth-child(n+4){animation-delay:.18s}
+#c>*:nth-child(n+5){animation-delay:.24s}
+@media (prefers-reduced-motion:reduce){#c>*,.pg{animation:none}.drawer,.scrim{transition:none}}
+#c{margin-top:20px}
+.tag{color:var(--muted);margin:0 0 18px;font-size:18px}
+.acts{display:grid;gap:10px;margin-bottom:28px}
+.btn{display:flex;justify-content:center;align-items:center;border:0;border-radius:14px;padding:14px;font:600 17px/1.2 "Sarabun",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.main{background:var(--accent);color:var(--bg)}
+.btn.dcb{background:#5865f2;color:#fff}
+.hd{font:600 20px/1.4 "Kanit",system-ui,sans-serif;margin:0 0 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:28px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;color:var(--text);text-decoration:none;font-weight:500;line-height:1.4}
+.steps{margin:0;padding-left:24px}.steps li{padding:4px 0}
+.rule{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 14px}
+.rule h2{font:600 20px/1.4 "Kanit",system-ui,sans-serif;margin:0 0 8px;color:var(--accent)}
+.rule p{margin:0 0 10px}
+.rule ul{list-style:none;margin:0 0 10px;padding:0}
+.rule li{border-top:1px solid var(--line);padding:10px 0}
+.pen{font-size:15px;background:var(--accent-bg);border-radius:8px;padding:8px 12px;margin-top:6px}
+</style>
+</head>
+<body>
+<header class="top">
+<button class="burger" id="bg" aria-label="เปิดเมนู" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<span class="brand">GREEN <b>TOWN</b></span>
+</header>
+<main><h1 id="t"></h1><div id="c"></div></main>
+<div class="scrim" id="sc"></div>
+<aside class="drawer" id="dr" aria-label="เมนู"></aside>
+<div class="toast" id="ts"></div>
+<script>
+var PLAY_URL="";
+var I={home:"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z M9 22V12h6v10",gallery:"M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z M8.5 10a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z M21 15l-5-5L5 21",rules:"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z M14 2v6h6 M16 13H8 M16 17H8 M10 9H8",faq:"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3 M12 17h.01",team:"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2 M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M23 21v-2a4 4 0 0 0-3-3.9 M16 3.1a4 4 0 0 1 0 7.8",shop:"M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z M3 6h18 M16 10a4 4 0 0 1-8 0",topup:"M1 4h22v16H1z M1 10h22",code:"M20 12v10H4V12 M2 7h20v5H2z M12 22V7 M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z",rank:"M12 15a7 7 0 1 0 0-14 7 7 0 0 0 0 14z M8.2 13.9L7 23l5-3 5 3-1.2-9.1",profile:"M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2 M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"};
+var G=[["เมือง",[["home","Home"],["rp","กฎ RP"],["country","กฎประเทศ"],["base","กฎการพื้นฐานกิจกรรม"],["council","COUNCIL RULES"],["police","POLICE RULES"],["medic","MEDIC RULES"]]]];
+var N={};var h='';
+G.forEach(function(g){g[1].forEach(function(p){N[p[0]]=p[1];if(p[2]){h+='<button class="nav sm" data-p="'+p[0]+'">'+p[1]+'</button>';return}h+='<button class="nav" data-p="'+p[0]+'"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="'+(I[p[0]]||I.rules)+'"/></svg>'+p[1]+'</button>'})});
+h+='<div class="cta"><button class="play" id="pl">▶ เข้าเล่นเลย</button><a class="dc" id="dc" href="https://discord.gg/nmVBxamzkz" target="_blank" rel="noopener">Discord</a></div>';
+var dr=document.getElementById("dr");dr.innerHTML=h;
+function set(o){document.body.classList.toggle("open",o);document.getElementById("bg").setAttribute("aria-expanded",o)}
+function view(){var p=location.hash.slice(1);if(!N[p])p="home";
+document.getElementById("t").textContent=p==="home"?"GREEN TOWN":N[p];
+
+document.title=(p==="home"?"":N[p]+" · ")+"GREEN TOWN";document.getElementById('c').innerHTML=p==='rp'?rp():p==='country'?rp(CT):p==='home'?home():'';window.scrollTo(0,0);var th=document.getElementById('t');th.classList.remove('pg');void th.offsetWidth;th.classList.add('pg');
+[].forEach.call(dr.querySelectorAll(".nav"),function(b){b.classList.toggle("on",b.dataset.p===p)})}
+dr.addEventListener("click",function(e){var b=e.target.closest(".nav");if(b){location.hash=b.dataset.p;set(false)}});
+function go(u){if(u){location.href=u}else{var t=document.getElementById("ts");t.textContent="แมพยังไม่เปิด";t.classList.add("show");setTimeout(function(){t.classList.remove("show")},1800)}}
+document.getElementById("pl").onclick=function(){go(PLAY_URL)};
+
+document.getElementById("bg").onclick=function(){set(true)};
+document.getElementById("sc").onclick=function(){set(false)};
+document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false)});
+var Y='🟨ใบเหลือง',O='🟧ใบส้ม',R='🟥ใบแดง',A=' / ตามดุลพินิจแอดมิน',X='หากกระทำผิดซ้ำซาก ปรับเงิน X3',Z='กระทำผิดซ้ำซาก ต่อเหตุการณ์ ';
+var P1=Y+' / '+Z+O+A,P2=O+' / '+Z+R+A,P3=Y+' / บำเพ็ญ 500 ไม้ / ปรับ 200,000 ic '+X+A,P4='บำเพ็ญ 100 ไม้ (ไม่มีจ่ายปลด) / ปรับ 200,000 ic';
+var RP=[
+['Roleplay [RP]',['สวมบทบาทเป็นตัวละครในเกมตามแบบชีวิตจริง โดยมีกฎข้อบังคับเซิร์ฟเวอร์คอยควบคุม']],
+['In Character [IC]',['การพูดหรือรับรู้จากเฉพาะบทบาทตัวละครในเกมเท่านั้น']],
+['Power Gaming (PG)',['การกระทำเหนือมนุษย์ ที่คนปกติในชีวิตจริงไม่ทำกัน ไม่สามารถทำได้ เช่น พูดตอนตาย กดวอตอนโดนล็อคมือ สไลด์ในน้ำ เป็นต้น','กรณีขอพูดตอนตาย ห้ามขอพูดมาด่าฝ่ายตรงข้าม หรือห้ามคอลไฟต์'],0,Y],
+['Out Of Character [OOC]',['เรื่องราวภายนอก ที่ไม่เกี่ยวกับภายในเมือง เช่น โพสด่าข้างนอกแล้วนำมาพูดในเกม'],[['กรณีโพสด่ากันข้างนอก ทางประเทศไม่มีความเกี่ยวข้องใดๆทั้งสิ้น เว้นแต่จะนำเข้ามาพูดถึงหรือบัพกันในเกม','ปรับ 500,000 บำเพ็ญ 200 ไม้ (ไม่มีจ่ายปลด) หากซ้ำซาก ปรับเงิน X3 หากจะส่งหลักฐาน แคปเต็มหน้าจอ พร้อมเวลา/วันที่ กับชื่อคนๆนั้นแบบชัดเจน'],['กล่าวถึงเรื่อง OOC โดยไม่ได้ขออนุญาต เช่น ไมค์, คอม, ออกเกม, เมาส์, เฟรมเรท, สเปคคอม คำอื่นๆ ยกเว้น FPS เพราะในประเทศเรามี บูสFPS','ปรับ 100,000 ต่อ 1 เหตุการณ์ [หากซ้ำซาก บำเพ็ญ 200 ไม้ + ปรับเงิน X3] ตามดุลพินิจของแอดมิน'],['เนื่องจากประเทศไม่ได้เป็น Roleplay 100% ทางทีมงานจะละเว้นการพูดถึงคำที่เป็นกระแสใน Social media และคำอื่นๆ ตามดุลพินิจของแอดมิน แต่ต้องไม่เข้าข่าย Toxic หรือ Sexual Harassment ต่อผู้เล่นคนอื่นๆ',P3]]],
+['Toxic',['ด่าด้วยคำหยาบหรือคำไม่สุภาพในทุกภาษา เช่น ด่าทอบุพการี หรือเหยียดเชื้อชาติ, ศาสนา, เพศ','หรือเกี่ยวข้องกับการ Bully เช่น การล้อเลียนรูปลักษณ์ OC แต่ถ้าเป็นการเรียกตัวละครภายใน IC จะไม่เป็นความผิด','รวมถึงการอุทาน-สบถ ด้วยคำหยาบหรือคำไม่สุภาพ เช่น เ-็ดแม่, อวัยวะเพศ [ญ] แต่ถ้าหากบุคคลนั้นๆ เป็นตัวละครภายใน IC และอีกฝั่งใช้คำพูดที่เป็นการเรียกตามรูปลักษณ์ของตัวละคร IC จะไม่มีความผิด เช่น ตัวละครอ้วน สีผมสีทอง แล้วมีคนเรียก ไออ้วนผมทอง จะไม่มีความผิด','หมายเหตุ : คำที่ปลดล็อค : ควย, หำ, อีดอก แต่ห้ามขยายความไปมากว่านี้ เช่น ควยดำ, หำดำ, อีดอกทอง อื่นๆ ฯลฯ'],[['กรณีด่า อีด-กทอง, อีแ-ด, หน้าหม-ย',P1],['กรณีด่า เรียกบุคคลที่เป็น ผู้หญิง+LGBTQ+ ว่าเฮีย',P1],['กรณีด่า อวัยวะเพศหญิง, การล้อเลียนรูปลักษณ์, คำเปรียบเปรียบถึงรูปลักษณ์, เสียง, นิสัยตุ๊ด หรือเหยียดเพศ',P1],['กรณีด่า พ่อ, แม่, ลูกอีลูกไอ้ต่างๆ, เ-็ดต่างๆ รวมถึงการอุทาน',P2],['กรณีด่า เชื้อชาติ พม่า, ลาว, เขมร, กัมพูชา, เวียดนาม',P1],['กรณีการเหยียดต่างๆ ที่นอกเหนือจาก เชื้อชาติ, ศาสนา, กษัตริย์ แอดมินจะพิจารณาตามหลักฐาน หรือบริบทในการพูด ณ เวลานั้นๆ',Y+' / ปรับ 200,000 ic '+X+A],['กรณีด่า พูดสองแง่สองง่าม ที่ทำให้ผู้เล่นรู้สึกถูกคุกคาม หรือ Toxic ไม่ว่าจะรูปแบบใด หากทีมงานตรวจสอบแล้วจะถูกลงโทษตามความเหมาะสม',P3]],0,['หมายเหตุ : หากมีคำด่านอกเหนือจากที่ได้ระบุไว้ข้างต้น แอดมินจะพิจารณาความผิดตามความเหมาะสม การตัดสินของ ADMIN ถือเป็นที่สิ้นสุด']],
+['Sexual Harassment',['การคุกคามทางเพศ เอ่ยถึงเรื่องเพศ และล่วงละเมิดทางเพศทุกรูปแบบ ทั้งวาจา การกระทำ ภาพ การใช้ Emote หรือพฤติกรรมที่ส่อไปทางเพศอย่างไม่เหมาะสม เช่น จุ่มศพ, ทำท่าทางปัสสาวะ, อุจจาระใส่ศพ (กรณีส่งเสียงที่ส่อไปทางการมีเพศสัมพันธ์ การทำเสียงคราง หรือคำพูด คอลเสียว/เสียว/อม/ลิ้น/เลีย/ชัก)'],0,P3],
+['Revenge Kill [RK]',['ผู้เล่นที่ถูกฆ่าตายจากข้างหลังจะไม่สามารถจำได้ว่าใครเป็นคนฆ่า และในตอนที่ตายไปแล้วจะไม่สามารถจำได้ว่าเขาพูดอะไรหรือไปเจอใครมาบ้าง [จะจำว่าใครฆ่าได้ต้องโดนฆ่าจากข้างหน้าเท่านั้น]'],0,P4],
+['Spawn Kill (SK)',['การดักจุดเกิด จุดวาร์ปต่างๆ เช่น จุดเกิด จุดกิจกรรม','การดักฆ่าตามจุดวาร์ป จุดเกิด จุดลง ทุกสถานที่ ตัวลอยอยู่ ก็ไม่สามารถแทงได้ทันที ต้องมีการวิ่ง หรือกระทำใดๆก่อน จึงจะสามารถฆ่าได้ (ต้องมีการ Overlay ทุกครั้ง)','กรณีผู้เล่นสลบแล้วเกิดเองจากระบบ ห้ามดักฆ่าผู้เล่นคนนั้น หลังจากเกิด 10 นาที ที่โรงพยาบาล คนที่เกิดสามารถหนีได้ ถ้าหากอีกฝ่ายแสดงการตอบโต้ท่าทาง หรือคำพูดที่เป็นการยั่วยุ สามารถทำสตอรี่ได้เลย','หากมีสตอรี่ ห้ามเหม่อเกิน 10 นาที หากมีการเหม่อเกิน 10 นาที จะสามารถแทงหรือฆ่าได้เลย หรือสามารถนำหลักฐานแจ้ง BK ได้','กรณีผู้เล่นพึ่งเข้าประเทศจะมีคูลดาวน์ติดตัว 1 นาที ห้ามทำดาเมจโดยเด็ดขาด เว้นผู้เล่นมีสตอรี่อยู่ก่อนแล้วโดยดาเมจจะไม่ถือเป็น Spawn kill','กรณีมีสตอรี่อยู่ หากเข้าเมืองมากลางคัน หรือในช่วงเวลา ขาแตะพื้นต้องทำสตอรี่ต่อทันที'],0,P4],
+['Drive By [DB]',['การขับรถไปชนผู้เล่นคนอื่นโดยแบบจงใจหรือการขับรถทับผู้เล่นอื่นโดยตั้งใจ [ผู้ที่โดนแจ้งต้องมีคลิปมาแย้งในกรณีภาพไม่ตรง]'],0,Y],
+['Deathmatch [DM]',['การฆ่าและปล้น(จก) ที่ไม่มีบทบาท หรือทำร้ายผู้อื่นมั่ว ทั้งๆ ที่ไม่เคยรู้จักกันหรือมีปากเสียงกันมาก่อน','หมายเหตุ : หากมีคนเคยทำให้เราไม่พอใจมากก่อน เราสามารถทำร้ายเค้าได้แต่ต้องพูดเกริ่นถึงสาเหตุก่อนหน้าก่อนที่จะลงมือทำร้าย'],0,Y+' / กระทำผิดซ้ำซาก '+R],
+['Breaking Roleplay [BK]',['การเบรคสตอรี่ของอีกฝั่ง ทำให้อีกฝั่งไม่สามารถดำเนินสตอรี่นั้นต่อไปได้'],0,Y],
+['Meta Gaming [MG]',['การนำบทบาทของตัวละครมาปนกับชีวิตจริง หรือการรับรู้บางสิ่งบางอย่างจากนอกเกม แล้วนำมามีผลต่อเนื้อหาในเกม รวมถึงห้ามใช้โปรแกรมสื่อสารนอกเกมทั้งหมด'],0,'ไม่มีผลต่อสตอรี่ ปรับ 500,000 ic + '+O+' / มีผลต่อสตอรี่ ปรับ 1,000,000 ic + '+O+' / กระทำผิดซ้ำซาก '+R],
+['Stream Snipe',['การนำข้อมูลเนื้อเรื่องการสตรีม (ถ่ายทอดสด / ดูคลิปไลฟ์สดการเล่นเกม) ของผู้เล่นท่านอื่นๆ มาใช้ดำเนินสตอรี่ หรือแจ้งใบผู้อื่น','Stream Snipe คือการดูผู้อื่นที่ Live Stream อยู่ขณะนั้น เพื่อนำข้อมูลมาใช้ประโยชน์ภายในเซิร์ฟเวอร์ แต่ละกรณีจะมีโทษหนักเบาต่างกัน'],[['กรณีที่ 1 : หาก A และ B มีสตอรี่กัน และมีการไปสอดส่อง Live Stream ของฝ่ายตรงข้าม [ทั้งอยู่ในประเทศ และไม่อยู่ในประเทศ]','สามารถฝากเรื่องกับแอดมิน เพื่อไกล่เกลี่ยเงิน ic หรือสิ่งของอื่นๆ กันได้ / ตามความร้ายแรงต่อเคสนั้นๆ '+Y+' / '+O+' / '+R+' อยู่ที่ดุลพินิจแอดมิน']]],
+['Multi ID',['การเล่น 2 บทบาท 2 ตัวละคร, 2 สตรีม / ดิสคอร์ด ชื่อเดิมคนเดิมเสียงคนเดิม แต่เล่นไอดีใหม่ หรือใช้คอมพิวเตอร์เครื่องเดียวกันในการสร้างตัวละครหลายตัวเพื่อเข้าไปเล่นในเซิร์ฟเวอร์เดียวกัน หรือการเล่นหลายบัญชีพร้อมกัน หรือให้ผู้อื่นเล่นแทนเรา เช่น เพื่อน พี่น้อง','หมายเหตุ : หากจะเล่นสตรีมเดิม / ดิสคอร์ดเดิม ต้องมีการรีตัว/จบโรล เท่านั้น ถึงจะสามารถเริ่มต้นใหม่ได้ [เปิด TK ขอจบโรล+รีตัว กับนายกได้]','หมายเหตุ : ต้องส่งหลักฐานชัดเจนที่เทียบได้ว่าบุคคลนี้เป็นบุคคลดังกล่าวจริงๆ โดยการส่งเทียบเสียงคลิปตัวเก่า และตัวใหม่ ของผู้เล่นคนนั้นๆ'],0,R],
+['Ban Evasion',['การที่ผู้เล่นถูกแบนไอดีหนึ่ง เพราะทำผิดกฎ เช่น toxic โปรแกรมช่วยเล่น หรือทำผิดกฎร้ายแรง แล้วสร้างไอดีใหม่หรือใช้คอมเครื่องใหม่เข้ามาเล่นต่อ โดยหวังว่าแอดมินจะไม่รู้ว่าเป็นคนเดิม','หมายเหตุ : ในกรณีเจตนาเข้ามาซ้ำๆ จากโทษใบแดงปกติจะโดนเป็นโทษใบแดง ไม่รีใบ'],0,R+' ไม่รีใบ']
+];
+function home(){var cs=[['rp','กฎ RP'],['country','กฎประเทศ'],['base','กฎการพื้นฐานกิจกรรม'],['council','COUNCIL RULES'],['police','POLICE RULES'],['medic','MEDIC RULES']];
+return '<p class="tag">เซิร์ฟเวอร์ Roleplay ภาษาไทย</p><div class="acts"><button class="btn main" data-play>▶ เข้าเล่นเลย</button><a class="btn dcb" href="https://discord.gg/nmVBxamzkz" target="_blank" rel="noopener">Discord</a></div><h2 class="hd">อ่านกฎ</h2><div class="grid">'+cs.map(function(c){return '<a class="card" href="#'+c[0]+'">'+c[1]+'</a>'}).join('')+'</div><h2 class="hd">เริ่มเล่นยังไง</h2><ol class="steps"><li>เข้า Discord ของเมือง</li><li>อ่านกฎ RP และกฎประเทศ</li><li>รอแมพเปิด</li><li>กดเข้าเล่น</li></ol>'}
+document.getElementById('c').addEventListener('click',function(e){if(e.target.closest('[data-play]'))go(PLAY_URL)});
+var B='ปรับ 200,000 ic/บำเพ็ญ 100 ไม้ (ไม่มีจ่ายปลด) / ต่อเหตุการณ์',F='ปรับ 200,000 ic';
+var CT=[
+['ข้อ 1',['สามารถพูดคุยหรือเอ่ยถึงเรื่องราวที่เคยมีสตอรี่กันที่ประเทศอื่นได้ แต่ไม่อนุญาตให้นำเรื่องจากประเทศอื่นมาบลัฟ หรือดำเนินสตอรี่','[ผู้เสียหายเท่านั้นที่จะแจ้งได้]'],0,'ปรับ 200,000 ic + บำเพ็ญ 100 ไม้ (ไม่มีจ่ายปลด)'],
+['ข้อ 2',['ห้ามพูดถึงประเทศอื่นภายในประเทศ หรือใน Discord รวมถึงห้ามชักจูง หรือโปรโมทสิ่งอื่นๆที่ไม่ได้รับอนุญาต'],0,O],
+['ข้อ 3',['ห้ามบูสไมค์ การบูสไมค์ของทางเซิร์ฟเวอร์จะแบ่งออกเป็นดังนี้'],[['กรณีคอลไฟต์หรือบัพ จนเสียงดังมากเกินไป จนเสียงแตก',B],['กรณีบูสไมค์เพื่อเป็นการบัพ จงใจทำการบูสไมค์',B],['กรณีใช้ Soundpad เพื่อจงใจก่อกวนหรือปั่นป่วนผู้เล่นอื่น หรือใช้ไปพร้อมกับการบูสไมค์',B],['กรณีมลพิษทางเสียงอื่นๆ เคาะหม้อ ตีของดังๆเพื่อก่อกวน',Y+A]],0],
+['ข้อ 4',['ห้ามเข้าวอสื่อสารของผู้อื่น ในขณะที่มีสตอรี่ หรือกำลังจะมีสตอรี่ หรือจงใจเข้าไปเพื่อพูดปั่นป่วน [เข้าผิดต้องขอโทษและออกทันที]'],0,'ปรับ 1,000,000 ic'],
+['ข้อ 5',['ห้ามพูดหรือมีพฤติกรรมส่อไปในการ “คุกคามทางเพศ, คุกคาม OC” รวมถึงการโพสทวิตเตอร์แบบลอยๆ จะถือว่ามีความผิดเหมือนกัน','[ผู้ถูกกระทำสามารถแจ้ง Admin ได้เลยทันที]'],0,P1],
+['ข้อ 6',['ห้ามใส่ชุดไม่มีแขน, ขา, มือ (อาวุธลอย) หรือส้นสูงรวมไปถึงรองเท้าที่ใส่แล้วบัคทำให้ตัวสูงไปเล่นกิจกรรมหรือทำสตอรี่โดยเด็ดขาด'],0,F],
+['ข้อ 8',['ถ้าหากไม่มีรายชื่อในแก๊งหรือครอบครัว หรือไม่ได้เป็นหน่วยงาน หรือแอบอ้างตนเป็นสมาชิก'],0,Y+' / กระทำผิดซ้ำซาก จะถือว่ามาเรื้อน '+R],
+['ข้อ 9',['การออก-เข้า แก๊ง/แฟม จะต้องติดคูลดาวน์ 7 วัน']],
+['ข้อ 10',['ห้ามห่อศพหน่วยงาน ตำรวจ แพทย์ ทุกกรณี'],0,Y+' / บำเพ็ญ 500 ไม้'],
+['ข้อ 11',['ห้ามก่อเหตุการณ์ กระทำความผิด กับผู้อื่นขณะบุคคลนั้นกำลังใช้ตู้เซฟ โต๊ะคราฟ หรือจุดขาแข็ง','[กฎข้อนี้ไม่ครอบคลุมกรณีมีการเริ่มเกิดเหตุการณ์มาก่อนจากด้านนอก กำลังใช้ตู้เซฟ โต๊ะคราฟ หรือจุดขาแข็ง]','[สามารถทำได้ ก็ต่อเมื่อเป็นเหตุการณ์ต่อเนื่องเข้ามาหรือมีสตอรี่กัน] [ต้องมีหลักฐานชัดเจนว่าเปิดอยู่]'],0,Y],
+['ข้อ 12',['ถ้าหากมีสตอรี่กัน รวมถึงผู้เล่นที่มีเวลาติดคุก ห้ามผู้เล่นทุกท่านที่มีสตอรี่ เข้าวอโซน เทรนนิ่ง กิจกรรมแอร์ดรอป, แข่งรถ, ไตรกีฬา รวมถึงกิจกรรมวาร์ปย้ายมิติต่างๆ เด็ดขาด [นอกจากมีการตกลงกันแล้วกับสภา หรือแอดมินรับรู้การตกลงนั้นๆแล้ว]'],0,'กฎ BK'],
+['ข้อ 13',['ห้ามโพสรูป OC / ลิงก์ OC / OC บน Twitter','[อนุโลมให้มีการส่งรูปภาพที่เกี่ยวกับ OC ในแชทข้อความมือถือได้ แต่ต้องไม่ใช้รูปภาพที่เกี่ยวกับการ Toxic, คุกคาม, ลามกอนาจต่างๆ]'],0,F],
+['ข้อ 14',['ห้ามโพส Twitter เรียก Admin'],0,F],
+['ข้อ 15',['ผู้เล่นที่ทำผิดกฎหนักๆ เช่น โปร บัคร้ายแรง เรื้อน จะไม่มีโอกาสได้กลับเข้ามาเล่นในเมืองอีก [ไม่มีปลดแบน]'],0,R+' รีตัว ไม่มีปลดแบน'],
+['ข้อ 16',['สำหรับผู้เล่นใหม่ทุกคน ที่ได้รับไวริสจากการกดยืนยันตัวตน เข้ามาก่อกวน เรื้อน หรือการเล่นโดยไม่อ่านกฎประเทศ'],0,R],
+['ข้อ 17',['ห้ามผู้เล่นที่เป็นเพศชายสร้างตัวละครผู้หญิง เพื่อเข้าไปเล่นแก๊งหญิงล้วน เด็ดขาด [สงวนสิทธิ์ให้เฉพาะ LGBTQ+ และผู้หญิงเท่านั้น]'],0,'ปรับ 1,000,000 ic ต่อคนกระทำ + '+O+' / กระทำผิดซ้ำซาก '+R],
+['ข้อ 18',['ห้ามใช้ Emote ขณะต่อสู้ เช่น แกล้งตาย นอนหลบ'],0,'ปรับ 1,000,000 ic'],
+['ข้อ 19',['ห้ามทะเลาะวิวาท หรือพิมพ์ด่ากันใน Discord ประเทศเด็ดขาด พบเห็นลงโทษบุคคลที่เกี่ยวข้องทั้งหมด รวมถึงการกด Emoji ต่างๆ ที่สื่อถึงการ Toxic'],0,'ตักเตือน / ปลดไวริส 7 วัน / ขึ้นอยู่กับดุลพินิจแอดมิน'],
+['ข้อ 20',['ปลอมแปลงหลักฐานการแจ้งใบ เพื่อโจมตีให้ผู้อื่นต้องโทษที่แจ้งเข้ามานั้นถือว่ามีความผิด'],0,R],
+['ข้อ 21',['หากมีการพบบัค ต้องแจ้ง Admin ในทันที !! หากมีการใช้ผลประโยชน์จากบัค'],0,R+' รีตัว ไม่รีใบ'],
+['ข้อ 22',['ห้ามประชาชนแต่งตัวเป็นหน่วยงาน'],0,O+' / กระทำผิดซ้ำซาก '+R]
+];
+function esc(s){return s.replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function rp(L){return (L||RP).map(function(r,i){var h='<section class="rule"><h2>'+esc(L?'ข้อ '+(i+1):r[0])+'</h2>';(r[1]||[]).forEach(function(t){h+='<p>'+esc(t)+'</p>'});if(r[2]&&r[2].length){h+='<ul>';r[2].forEach(function(c){h+='<li>'+esc(c[0])+'<div class="pen">โทษ : '+esc(c[1])+'</div></li>'});h+='</ul>'}(r[4]||[]).forEach(function(t){h+='<p>'+esc(t)+'</p>'});if(r[3])h+='<div class="pen">โทษ : '+esc(r[3])+'</div>';return h+'</section>'}).join('')}
+window.addEventListener("hashchange",view);view();
+</script>
+</body>
+</html>
